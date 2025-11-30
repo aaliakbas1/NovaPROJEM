@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+array com_google_android_gms_fonts_certs
+array com_google_android_gms_fonts_certs_dev
+array com_google_android_gms_fonts_certs_prod
+color ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string notification_button_enable
+string notification_button_skip
+string notification_desc
+string notification_title
+string onboarding_button_next
+string onboarding_button_start
+string onboarding_desc_1
+string onboarding_desc_2
+string onboarding_desc_3
+string onboarding_teaser
+string onboarding_title_1
+string onboarding_title_2
+string onboarding_title_3
+string quiz_match_potential
+string quiz_title
+string teaser_button
+string teaser_subtitle
+string teaser_title
+style Theme.Nova

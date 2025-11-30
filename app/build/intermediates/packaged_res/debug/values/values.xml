@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlZzvnrm60p58JlfdxhPB/75I94W3lM8C5fCW2+DT62U0kDLxV84e0nPKiDJB79+fcKKggvG+7TRx06+RH220WonDH86oR5yRgMDIkgQDCEK/LeU3lKah2QhHPXyXN19qgBTj2/Uyd65VK4b0b42j74PKC83ZduAsht4Pq52e4V3yZ5Jht71YxItCqFac7vs780z+lOjA365y5ppGPL4pT/eFIqG7h3076zYzQnZyrKTk98U67En71sCjc0kCAQOjgfwwgfkwHQYDVR0OBBYEFN5vRWymKjngpQ+La56AA0WayaAZMIGmBgNVHSMEgZ4wgZuAFN5vRWymKjngpQ+La56AA0WayaAZoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JJrSu33Jl35ZaILnXbhM2IbJBHZUBI19SlZ7kk5W52zmoll004XrCwTjA1v+5ahIq/5X76a71JzD1ctGEeM56q7nJ1sE6Y9kF0pSPK4WSJ0RCl7zDk8sjXcs6qV9ZlJ4lM+i6lpT2FGn8clene+D3qZ7+0k42s5zXGCY2UgP95ppN3tn5qMoPQB3bP2nSwcl/g6kCArLE1N2hWzpxz0fv3plfMY4qWq848J0Q9i5lzUgM9ovv1j0jow308fmm0u14y3mY9q33C8q9qI=
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlZzvnrm60p58JlfdxhPB/75I94W3lM8C5fCW2+DT62U0kDLxV84e0nPKiDJB79+fcKKggvG+7TRx06+RH220WonDH86oR5yRgMDIkgQDCEK/LeU3lKah2QhHPXyXN19qgBTj2/Uyd65VK4b0b42j74PKC83ZduAsht4Pq52e4V3yZ5Jht71YxItCqFac7vs780z+lOjA365y5ppGPL4pT/eFIqG7h3076zYzQnZyrKTk98U67En71sCjc0kCAQOjgfwwgfkwHQYDVR0OBBYEFN5vRWymKjngpQ+La56AA0WayaAZMIGmBgNVHSMEgZ4wgZuAFN5vRWymKjngpQ+La56AA0WayaAZoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JJrSu33Jl35ZaILnXbhM2IbJBHZUBI19SlZ7kk5W52zmoll004XrCwTjA1v+5ahIq/5X76a71JzD1ctGEeM56q7nJ1sE6Y9kF0pSPK4WSJ0RCl7zDk8sjXcs6qV9ZlJ4lM+i6lpT2FGn8clene+D3qZ7+0k42s5zXGCY2UgP95ppN3tn5qMoPQB3bP2nSwcl/g6kCArLE1N2hWzpxz0fv3plfMY4qWq848J0Q9i5lzUgM9ovv1j0jow308fmm0u14y3mY9q33C8q9qI=
+        </item>
+    </string-array>
+    <color name="ic_launcher_background">#6A1B9A</color>
+    <string name="app_name">Nova</string>
+    <string name="notification_button_enable">Evet, Haber Ver</string>
+    <string name="notification_button_skip">Şimdilik Hayır</string>
+    <string name="notification_desc">Seninle %90 üzeri uyumlu biri bulunduğunda sana haber verelim mi? Söz veriyoruz, spam yok.</string>
+    <string name="notification_title">Eşleşmeleri Kaçırma</string>
+    <string name="onboarding_button_next">İlerle</string>
+    <string name="onboarding_button_start">Hemen Başla</string>
+    <string name="onboarding_desc_1">Nova, seni sadece fotoğraflarınla değil, değerlerinle eşleştirir.</string>
+    <string name="onboarding_desc_2">Sohbet tıkandığında veya tavsiyeye ihtiyacın olduğunda AI Koçun seninle.</string>
+    <string name="onboarding_desc_3">Ghost modu ve güvenli sohbet ile kontrol tamamen sende.</string>
+    <string name="onboarding_teaser">Seninle %87 uyumlu kişiler seni bekliyor!</string>
+    <string name="onboarding_title_1">Yüzeysel Değil, Derin Bağlar.</string>
+    <string name="onboarding_title_2">Yanında Bir Wingman Var.</string>
+    <string name="onboarding_title_3">Sen İstemeden Kimse Göremez.</string>
+    <string name="quiz_match_potential">Potansiyel Eşleşme:</string>
+    <string name="quiz_title">Hızlı Uyum Testi</string>
+    <string name="teaser_button">Onları Göster</string>
+    <string name="teaser_subtitle">Bölgende seninle yüksek uyumlu 14 kişi bulduk.</string>
+    <string name="teaser_title">Harika!</string>
+    <style name="Theme.Nova" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

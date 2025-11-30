@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.nova.app-merged_res-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nova.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nova.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nova.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nova.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nova.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

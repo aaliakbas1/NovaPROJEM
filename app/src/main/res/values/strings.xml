@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Nova</string>
+
+    <!-- Onboarding (Revize) -->
+    <string name="onboarding_title_1">Yüzeysel Değil, Derin Bağlar.</string>
+    <string name="onboarding_desc_1">Nova, seni sadece fotoğraflarınla değil, değerlerinle eşleştirir.</string>
+    
+    <string name="onboarding_title_2">Yanında Bir Wingman Var.</string>
+    <string name="onboarding_desc_2">Sohbet tıkandığında veya tavsiyeye ihtiyacın olduğunda AI Koçun seninle.</string>
+    
+    <string name="onboarding_title_3">Sen İstemeden Kimse Göremez.</string>
+    <string name="onboarding_desc_3">Ghost modu ve güvenli sohbet ile kontrol tamamen sende.</string>
+    
+    <string name="onboarding_button_next">İlerle</string>
+    <string name="onboarding_button_start">Hemen Başla</string>
+    <string name="onboarding_teaser">Seninle %87 uyumlu kişiler seni bekliyor!</string>
+
+    <!-- Notification Priming (Soft Ask) -->
+    <string name="notification_title">Eşleşmeleri Kaçırma</string>
+    <string name="notification_desc">Seninle %90 üzeri uyumlu biri bulunduğunda sana haber verelim mi? Söz veriyoruz, spam yok.</string>
+    <string name="notification_button_enable">Evet, Haber Ver</string>
+    <string name="notification_button_skip">Şimdilik Hayır</string>
+
+    <!-- Quick Match Quiz -->
+    <string name="quiz_title">Hızlı Uyum Testi</string>
+    <string name="quiz_match_potential">Potansiyel Eşleşme:</string>
+    
+    <!-- Teaser Result -->
+    <string name="teaser_title">Harika!</string>
+    <string name="teaser_subtitle">Bölgende seninle yüksek uyumlu 14 kişi bulduk.</string>
+    <string name="teaser_button">Onları Göster</string>
+</resources>
